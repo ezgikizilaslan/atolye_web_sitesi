@@ -1,0 +1,342 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+    transition: background-color 0.5s, color 0.5s; 
+}
+
+
+body.dark-mode {
+    background-color: #2c3e50;
+    color: #f8f9fa;
+}
+body.dark-mode .section h2, body.dark-mode .faaliyet-icerik h3 {
+    color: #fff;
+}
+body.dark-mode .faaliyet-kart, body.dark-mode .about-text, body.dark-mode .form-container {
+    background-color: #34495e;
+    color: #fff;
+}
+
+
+header {
+    background-color: #ffffff;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+}
+
+.nav-menu li {
+    margin-left: 20px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+
+.nav-menu a:hover {
+    color: #2980b9;
+}
+
+
+.hero {
+background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2lbPHDIQAEt5j2oPQvcQpMrogwg_U3kUklHdbzKqMzhzSJAP5nOB37Zw&s=10');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; 
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+    margin-top: 60px;
+}
+
+
+.hero h1 {
+    font-size: 56px; 
+    font-weight: 800; 
+    line-height: 1.2; 
+    letter-spacing: 1px; 
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7); 
+}
+
+
+.hero p {
+    font-size: 20px; 
+    font-weight: 400;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7);
+}
+
+.hero-btn, .js-btn {
+    background-color: #2980b9;
+    color: white;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    margin: 10px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.js-btn {
+    background-color: #e67e22;
+}
+
+.hero-btn:hover { background-color: #3498db; }
+.js-btn:hover { background-color: #d35400; }
+
+
+.section {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.section-desc {
+    color: #7f8c8d;
+    margin-bottom: 40px;
+}
+
+.about-container {
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left
+}
+
+.media-box {
+    margin-top: 20px;
+}
+
+
+.faaliyet-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.about-container hr {
+    margin: 20px 0;
+    border: 0;
+    border-top: 1px solid #eee;
+
+}
+.faaliyet-kart {
+    background: white;
+    flex: 1;
+    min-width: 280px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    text-align: left;
+    transition: transform 0.3s;
+}
+
+.faaliyet-kart:hover {
+    transform: translateY(-5px);
+}
+
+.faaliyet-resim {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.faaliyet-icerik {
+    padding: 20px;
+}
+
+.faaliyet-icerik h3 {
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+
+
+.tablo-alani {
+    margin-top: 50px;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.tablo-alani h3 {
+    margin-bottom: 20px;
+    color: #2c3e50;
+    font-size: 22px;
+}
+
+.tablo-alani table {
+    width: 100%;
+    border-collapse: collapse; 
+    text-align: left;
+}
+
+
+.tablo-alani th {
+    background-color: #2c3e50;
+    color: white;
+    padding: 12px;
+    font-weight: 600;
+}
+
+
+.tablo-alani td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd; 
+}
+
+
+.tablo-alani tr:hover {
+    background-color: #f1f2f6;
+}
+
+
+body.dark-mode .tablo-alani {
+    background-color: #34495e !important;
+    color: #fff;
+}
+body.dark-mode .tablo-alani h3 {
+    color: #fff;
+}
+body.dark-mode .tablo-alani td {
+    border-bottom: 1px solid #555;
+}
+body.dark-mode .tablo-alani tr:hover {
+    background-color: #4f5d73;
+}
+
+.form-container {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.radio-label {
+    display: inline !important;
+    font-weight: normal !important;
+    margin-right: 15px;
+    margin-left: 5px;
+}
+
+.submit-btn, .reset-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.submit-btn { background-color: #2c3e50; color: white; }
+.reset-btn { background-color: #e74c3c; color: white; }
+
+
+.map-container {
+    margin-top: 25px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+
+
+
+body.dark-mode .about-container {
+    background-color: #34495e !important;
+    border-left-color: #3498db !important; 
+}
+
+
+body.dark-mode .about-container p,
+body.dark-mode .about-container strong,
+body.dark-mode .about-container em,
+body.dark-mode .about-container span,
+body.dark-mode .media-box p strong {
+    color: #ffffff !important;
+}
